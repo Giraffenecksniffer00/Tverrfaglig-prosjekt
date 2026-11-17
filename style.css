@@ -1,0 +1,49 @@
+ul {list-style-type: none;}
+body {font-family: Verdana, sans-serif;}
+
+.monthDiv {
+    padding: 70px 25px;
+    width: 100%;
+    background: #ffffff;
+    text-align: center;
+}
+
+.monthDiv ul li {
+    color: #FFA500;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.monthDiv .prev {
+    float: left;
+    padding-top: 10px;
+}
+
+.monthDiv .next {
+    float:right;
+    padding-top: 10px;
+}
+
+.weekdays li {
+    display: inline-block;
+    width: 12%;
+    color: #FFA500;
+    text-align: center;
+}
+
+.days li {
+    list-style-type: none;
+    display: inline-block;
+    width: 10%;
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 12px;
+    color: darkgrey;
+}
+
+.days li .active {
+    padding: 5px;
+    background: #ffffff;
+    color: #FFA500;
+}
