@@ -1,15 +1,16 @@
+* {box-sizing: border-box;}
 ul {list-style-type: none;}
 body {font-family: Verdana, sans-serif;}
 
 .monthDiv {
     padding: 70px 25px;
     width: 100%;
-    background: #ffffff;
+    background: #FFA500;
     text-align: center;
 }
 
 .monthDiv ul li {
-    color: #FFA500;
+    color: #ffffff;
     font-size: 20px;
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -24,12 +25,23 @@ body {font-family: Verdana, sans-serif;}
     float:right;
     padding-top: 10px;
 }
+.weekdays {
+    margin: 0;
+    padding: 10px 0;
+    background-color: #bcbcbc;
+}
 
 .weekdays li {
     display: inline-block;
     width: 12%;
-    color: #FFA500;
+    color: #000000;
     text-align: center;
+}
+
+.days {
+    margin: 0;
+    padding: 10px 0;
+    background-color: #dedede;
 }
 
 .days li {
@@ -39,11 +51,24 @@ body {font-family: Verdana, sans-serif;}
     text-align: center;
     margin-bottom: 5px;
     font-size: 12px;
-    color: darkgrey;
+    color: rgb(0, 0, 0);
 }
 
 .days li .active {
     padding: 5px;
-    background: #ffffff;
-    color: #FFA500;
+    background: #FFA500;
+    color: #000000;
+}
+
+@media screen and (max-width:720px) {
+    .weekdays li, .days li {width: 13.1%;}
+}
+
+@media screen and (max-width: 420px) {
+    .weekdays li, .days li {width: 12.5%;}
+    .days li .active {padding: 2px;}
+}
+
+@media screen and (max-width: 290px) {
+    .weekdays li, .days li {width: 12.2%;}
 }
