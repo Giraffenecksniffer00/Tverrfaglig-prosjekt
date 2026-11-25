@@ -72,3 +72,37 @@ body {font-family: Verdana, sans-serif;}
 @media screen and (max-width: 290px) {
     .weekdays li, .days li {width: 12.2%;}
 }
+
+
+
+
+
+
+.topNav {
+    overflow: hidden;
+    background-color: #333;
+}
+
+.topNav a {
+    float: left;
+    color: orange;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.topNav a:hover{
+    background-color: #6d6d6d;
+}
+
+.topNav a:active {
+    background-color: orange;
+    color: white;
+}
+
+.topNav .icon {
+    display: none;
+}
+
+
