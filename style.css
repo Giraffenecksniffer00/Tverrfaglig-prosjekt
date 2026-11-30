@@ -106,7 +106,7 @@ body {font-family: Verdana, sans-serif;}
 }
 
 
-.singupDiv {
+#singupDiv {
     overflow: hidden;
     background-color: #FFA500;
     margin-top: 225px;
@@ -116,7 +116,7 @@ body {font-family: Verdana, sans-serif;}
     margin-right: auto;   
 }
 
-.singupDiv a {
+#singupDiv a {
     display: block;
     border-radius: 12px;
     color: white;
@@ -127,8 +127,8 @@ body {font-family: Verdana, sans-serif;}
     padding: 20px 0;
 }
 
-.loginDiv {
-        overflow: hidden;
+#loginDiv {
+    overflow: hidden;
     background-color: #FFA500;
     margin-top: 22px;
     width: 200px;
@@ -137,8 +137,8 @@ body {font-family: Verdana, sans-serif;}
     margin-right: auto;  
 }
 
-.loginDiv a {
-        display: block;
+#loginDiv a {
+    display: block;
     border-radius: 12px;
     color: white;
     text-decoration: none;
@@ -148,10 +148,75 @@ body {font-family: Verdana, sans-serif;}
     padding: 20px 0;
 }
 
-.singupDiv a:hover{
+#singupDiv a:hover{
     background-color: #c88303;
 }
 
-.loginDiv a:hover{
+#loginDiv a:hover{
     background-color: #c88303;
+}
+
+body {font-family: Arial, Helvetica, sans-serif;}
+* {box-sizing: border-box;}
+
+#mainSingupPage input[type=text], 
+#mainSingupPage input[type=password] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background-color: #FFA500;
+}
+
+#mainSingupPage input [type=text]:focus, 
+#mainSingupPage input[type=password]:focus {
+    background-color: #bcbcbc;
+    outline: none;
+}
+
+#mainSingupPage hr {
+    border: 1px solid #000000;
+    margin-bottom: 25px;
+}
+
+#mainSingupPage button {
+    background-color: FFA500;
+    color: black;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+}
+
+#mainSingupPage button:hover {
+    opacity: 1;
+}
+
+#cancelbtn {
+    padding: 14px 20px;
+    background-color: red;
+}
+
+#cancelbtn, #signupbtn {
+    float: left;
+    width: 50%;
+}
+
+#container {
+    padding: 16px;
+}
+
+#clearfix::after {
+    content:"";
+    clear: both;
+    display: table;
+}
+
+@media screen and (max-width: 300px) {
+    #cancelbtn, #signupbtn {
+        width: 100%;
+    }
 }

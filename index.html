@@ -17,11 +17,36 @@
         <button id="calendarTopNav">Kalender</button>
     </div>
 
-    <div id="homeDiv" style="display: none;">HOME PAGE</div>
-    <div id="singupDiv" id="mainSingup">
-        <a href="#signup">Signup</a>
+    <div id="homeDiv" style="display: none;">
+        <div id="mainSingupPage">
+            <form action="/Trverrfaglig Prosjekt/style.css" style="border: 1px solid #ccc;">
+                <div id="container">
+                <h1>Sign up</h1>
+                <hr>
+                <label for="email"><b>Email</b></label>
+                <input type="text" placeholder="Enter a Email" name="Email" required>
+                
+                <label for="password"><b>Password</b></label>
+                <input type="text" placeholder="Enter a Password" name="Passowrd" required>
+
+                <label for="password repeat"><b>Repeat Password</b></label>
+                <input type="text" placeholder="Repeat the Passowrd" name="Repeat Passowrd" required>
+
+                <div id="clearfix">
+                    <button type="button" id="cancelbtn">Cancel</button>
+                    <button type="button" id="signupbtn">Sign Up</button>
+                </div>
+            </div>
+            </form>
+        </div>
+    <div id="mainLoginPage">
+
     </div>
-    <div id="loginDiv" id="mainLogin">
+    </div>
+    <div id="singupDiv" id="mainSingup" style="display: none;">
+        <a href="#signup">Sign Up</a>
+    </div>
+    <div id="loginDiv" id="mainLogin" style="display: none;">
         <a href="#login">Login</a>
     </div>
     <div id="profileDiv" style="display: none;">PROFILE</div>
