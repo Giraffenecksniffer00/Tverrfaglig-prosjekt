@@ -106,7 +106,7 @@ body {font-family: Verdana, sans-serif;}
 }
 
 
-#singupDiv {
+#signupDiv {
     overflow: hidden;
     background-color: #FFA500;
     margin-top: 225px;
@@ -116,7 +116,7 @@ body {font-family: Verdana, sans-serif;}
     margin-right: auto;   
 }
 
-#singupDiv a {
+#signupDiv a {
     display: block;
     border-radius: 12px;
     color: white;
@@ -148,7 +148,7 @@ body {font-family: Verdana, sans-serif;}
     padding: 20px 0;
 }
 
-#singupDiv a:hover{
+#signupDiv a:hover{
     background-color: #c88303;
 }
 
@@ -192,7 +192,7 @@ body {font-family: Arial, Helvetica, sans-serif;}
 }
 
 #mainSignupPage button {
-    background-color: FFA500;
+    background-color: white;
     color: black;
     padding: 14px 20px;
     margin: 8px 0;
@@ -207,6 +207,11 @@ body {font-family: Arial, Helvetica, sans-serif;}
     opacity: 1;
 }
 
+#mainSignupPage h1 {
+    text-align: center;
+    font-size: 40px;
+}
+
 #cancelbtn {
     padding: 14px 20px;
     background-color: white;
@@ -218,6 +223,84 @@ body {font-family: Arial, Helvetica, sans-serif;}
 }
 
 #signupbtn {
+    padding: 14px 20px;
+    background-color: white;
+}
+
+#container {
+    padding: 16px;
+}
+
+#clearfix::after {
+    content:"";
+    clear: both;
+    display: table;
+}
+
+@media screen and (max-width: 300px) {
+    #cancelbtn, #signupbtn {
+        width: 100%;
+    }
+}
+
+#mainLoginPage {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    border: 1px solid #FFA500;
+    border-radius: 15px;
+    background-color: #FFA500;
+    box-shadow: 0 4px 10px rgb(0, 0, 0);
+}
+
+#mainLoginPage input[type=text], 
+#mainLoginPage input[type=password] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background-color: white;
+    border-radius: 12px;
+}
+
+#mainLoginPage hr {
+    border: 1px solid #FFA500;
+    margin-bottom: 25px;
+}
+
+#mainLoginPage button {
+    background-color: white;
+    color: black;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+    border-radius: 12px;
+}
+
+#mainLoginPage button:hover {
+    opacity: 1;
+}
+
+#mainLoginPage h1 {
+    text-align: center;
+    font-size: 40px;
+}
+
+#cancelbtn {
+    padding: 14px 20px;
+    background-color: white;
+}
+
+#cancelbtn, #loginbtn {
+    float: left;
+    width: 50%;
+}
+
+#loginbtn {
     padding: 14px 20px;
     background-color: white;
 }
