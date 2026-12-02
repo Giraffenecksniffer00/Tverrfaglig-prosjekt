@@ -2,75 +2,74 @@
 ul {list-style-type: none;}
 body {font-family: Verdana, sans-serif;}
 
-.monthDiv {
+#monthDiv {
     padding: 70px 25px;
     width: 100%;
     background: #FFA500;
     text-align: center;
 }
 
-.monthDiv ul li {
-    color: #ffffff;
+#monthDiv ul li {
+    color: white;
     font-size: 20px;
     text-transform: uppercase;
     letter-spacing: 3px;
 }
 
-.monthDiv .prev {
+#monthDiv #prev {
     float: left;
     padding-top: 10px;
 }
 
-.monthDiv .next {
+#monthDiv #next {
     float:right;
     padding-top: 10px;
 }
-.weekdays {
+#weekdays {
     margin: 0;
     padding: 10px 0;
-    background-color: #bcbcbc;
+    background-color: #FFA500;
 }
 
-.weekdays li {
+#weekdays li {
     display: inline-block;
     width: 12%;
-    color: #000000;
+    color: white;
     text-align: center;
 }
 
-.days {
+#days {
     margin: 0;
     padding: 10px 0;
-    background-color: #dedede;
+    background-color: #FFA500;
 }
 
-.days li {
+#days li {
     list-style-type: none;
     display: inline-block;
     width: 10%;
     text-align: center;
     margin-bottom: 5px;
     font-size: 12px;
-    color: rgb(0, 0, 0);
+    color: white;
 }
 
-.days li .active {
+#days li #active {
     padding: 5px;
-    background: #FFA500;
-    color: #000000;
+    color: white;
 }
 
 @media screen and (max-width:720px) {
-    .weekdays li, .days li {width: 13.1%;}
+    #weekdays li, #days li {width: 13.1%;}
 }
 
 @media screen and (max-width: 420px) {
-    .weekdays li, .days li {width: 12.5%;}
-    .days li .active {padding: 2px;}
+    #weekdays li, #days li {width: 12.5%;}
+    #days li #active {padding: 2px;}
 }
 
 @media screen and (max-width: 290px) {
-    .weekdays li, .days li {width: 12.2%;}
+    #weekdays li, #days li {width: 12.2%;}
 }
 
 
@@ -319,4 +318,14 @@ body {font-family: Arial, Helvetica, sans-serif;}
     #cancelbtn, #signupbtn {
         width: 100%;
     }
+}
+
+#calendarDiv {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    border: 1px solid #FFA500;
+    border-radius: 15px;
+    background-color: #FFA500;
+    box-shadow: 0 4px 10px rgb(0, 0, 0);
 }
