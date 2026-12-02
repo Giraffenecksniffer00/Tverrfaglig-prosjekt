@@ -158,6 +158,8 @@ body {font-family: Verdana, sans-serif;}
 body {font-family: Arial, Helvetica, sans-serif;}
 * {box-sizing: border-box;}
 
+/* sign up page */
+
 #mainSignupPage {
     max-width: 500px;
     margin: 40px auto;
@@ -211,10 +213,14 @@ body {font-family: Arial, Helvetica, sans-serif;}
     font-size: 40px;
 }
 
+/* cancelbtn for sign up */
+
 #cancelbtn {
     padding: 14px 20px;
     background-color: white;
 }
+
+/* plassering for sign up cancel og signup button */
 
 #cancelbtn, #signupbtn {
     float: left;
@@ -226,9 +232,13 @@ body {font-family: Arial, Helvetica, sans-serif;}
     background-color: white;
 }
 
+/* container for sign up */
+
 #container {
     padding: 16px;
 }
+
+/* sign up clearfix */
 
 #clearfix::after {
     content:"";
@@ -241,6 +251,8 @@ body {font-family: Arial, Helvetica, sans-serif;}
         width: 100%;
     }
 }
+
+/* login page */
 
 #mainLoginPage {
     max-width: 500px;
@@ -289,10 +301,14 @@ body {font-family: Arial, Helvetica, sans-serif;}
     font-size: 40px;
 }
 
+/* cancelbtn for login */
+
 #cancelbtn {
     padding: 14px 20px;
     background-color: white;
 }
+
+/* plassering for login cancel button og login button */
 
 #cancelbtn, #loginbtn {
     float: left;
@@ -304,9 +320,13 @@ body {font-family: Arial, Helvetica, sans-serif;}
     background-color: white;
 }
 
+/* container for login */
+
 #container {
     padding: 16px;
 }
+
+/* login clearfix */
 
 #clearfix::after {
     content:"";
