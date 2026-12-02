@@ -1,7 +1,7 @@
 const mainTopNav = document.getElementById("mainTopNav");
 let currentTopNavButton = document.getElementById("homeDiv");
-const signUpLoginDiv = document.getElementById("signUpLoginDiv")
 
+const signUpLoginDiv = document.getElementById("signUpLoginDiv")
 const signupDiv = document.getElementById("signupDiv")
 const loginDiv = document.getElementById("loginDiv")
 const mainSignupPage = document.getElementById("mainSignupPage")
@@ -13,6 +13,9 @@ let loggedIn = true
 
 if (loggedIn) {
     mainTopNav.style.display = "Block"
+    loginDiv.style.display = "None"
+    signupDiv.style.display = "None"
+    currentTopNavButton.style.display = "Block"
 } else {
     signUpLoginDiv.display = "Block"
 }
