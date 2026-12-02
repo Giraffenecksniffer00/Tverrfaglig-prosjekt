@@ -1,6 +1,33 @@
 const mainTopNav = document.getElementById("mainTopNav");
 let currentTopNavButton = document.getElementById("homeDiv");
+const signUpLoginDiv = document.getElementById("signUpLoginDiv")
+
+const signupDiv = document.getElementById("signupDiv")
+const loginDiv = document.getElementById("loginDiv")
+const mainSignupPage = document.getElementById("mainSignupPage")
+const mainLoginPage = document.getElementById("mainLoginPage")
+
 let topNavDivsDict = {}
+
+let loggedIn = true
+
+if (loggedIn) {
+    mainTopNav.style.display = "Block"
+} else {
+    signUpLoginDiv.display = "Block"
+}
+
+signupDiv.addEventListener("click", () => {
+    loginDiv.style.display = "None"
+    signupDiv.style.display = "None"
+    mainSignupPage.style.display = "Block"
+})
+
+loginDiv.addEventListener("click", () => {
+    loginDiv.style.display = "None"
+    signupDiv.style.display = "None"
+    mainLoginPage.style.display = "Block"
+})
 
 for (let topNavButton of mainTopNav.children) {
     topNavDivsDict[topNavButton.id] = document.getElementById(topNavButton.id.replace("TopNav", "Div"))
