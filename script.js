@@ -7,6 +7,11 @@ const loginDiv = document.getElementById("loginDiv")
 const mainSignupPage = document.getElementById("mainSignupPage")
 const mainLoginPage = document.getElementById("mainLoginPage")
 
+const searchbtn = document.getElementById("searchbtn")
+const addbtn = document.getElementById("addbtn")
+const searchDiv = document.getElementById("searchDiv")
+const addItemsDiv = document.getElementById("addItemsDiv")
+
 let topNavDivsDict = {}
 
 let loggedIn = true
@@ -43,3 +48,15 @@ for (let topNavButton of mainTopNav.children) {
         }
     })
 }
+
+searchbtn.addEventListener("click", () => {
+    searchbtn.style.display = "None"
+    addbtn.style.display = "None"
+    searchDiv.style.display = "Block"
+})
+
+addbtn.addEventListener("click", () => {
+    searchbtn.style.display = "None"
+    addbtn.style.display = "None"
+    addItemsDiv.style.display = "Block"
+})
