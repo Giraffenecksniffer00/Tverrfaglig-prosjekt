@@ -15,6 +15,11 @@ const addItemsDiv = document.getElementById("addItemsDiv")
 const saleReturnbtn = document.getElementById("saleReturnbtn")
 const searchReturnbtn = document.getElementById("searchReturnbtn")
 
+const calendar = document.getElementById("calendar")
+const calendarButton10 = document.getElementById("active")
+const plandayDiv = document.getElementById("plandayDiv")
+const calendarReturnbtn = document.getElementById("calendarReturnbtn")
+
 let topNavDivsDict = {}
 
 let loggedIn = true
@@ -74,4 +79,14 @@ searchReturnbtn.addEventListener("click", () => {
     searchbtn.style.display = "Block"
     addbtn.style.display = "Block"
     searchDiv.style.display = "None"
+})
+
+calendarButton10.addEventListener("click", () => {
+    calendar.style.display = "None"
+    plandayDiv.style.display = "Block"
+})
+
+calendarReturnbtn.addEventListener("click",  () => {
+    calendar.style.display = "Block"
+    plandayDiv.style.display = "None"
 })

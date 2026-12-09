@@ -105,7 +105,7 @@ body {font-family: Verdana, sans-serif;}
     #weekdays li, #days li {width: 12.2%;}
 }
 
-#calendarDiv #calendarReturnbtn {
+#calendar #calendarReturnbtn {
     display: inline-block;
     width: 20%;
     margin: 8px 0;
@@ -115,7 +115,7 @@ body {font-family: Verdana, sans-serif;}
     font-weight: bold;
 }
 
-#calendarDiv button {
+#calendar button {
     background-color: white;
     color: white;
     padding: 14px 20px;
@@ -392,7 +392,7 @@ body {font-family: Arial, Helvetica, sans-serif;}
     }
 }
 
-#calendarDiv {
+#calendar {
     max-width: 1000px;
     margin: 40px auto;
     padding: 50px 60px;
