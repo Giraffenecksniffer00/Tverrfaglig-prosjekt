@@ -100,7 +100,7 @@
             <li>7</li>
             <li>8</li>
             <li>9</li>
-            <li><span id="active">10</span></li>
+            <li><button type="button" id="active">10</button></li>
             <li>11</li>
             <li>12</li>
             <li>13</li>
@@ -122,7 +122,21 @@
             <li>29</li>
             <li>30</li>
         </ul>
-        <button type="button" id="calendarReturnbtn">Back</button>
+        <div id="plandayDiv">
+            <h1>Set up your own day</h1>
+                <hr>
+                <label for="hobby"><b>what hobby are you planing ofr</b></label>
+                <input type="text" id="hobbyName" placeholder="Enter the hobby name" name="Hobby Name" required>
+                
+                <label for="time"><b>Enter a time period</b></label>
+                <input type="text" id="timePeriod" placeholder="Enter the time period" name="Entertime" required>
+
+                <div id="clearfix">
+                    <button type="button" id="savebtn">Save</button>
+                    <button type="button" id="daydiscardbtn">Discard</button>
+                    <button type="button" id="calendarReturnbtn">Back</button>
+                </div>
+        </div>
     </div>
     <div id="signUpLoginDiv">
         <div id="signupDiv">

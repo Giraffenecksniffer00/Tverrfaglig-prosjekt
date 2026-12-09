@@ -71,6 +71,16 @@ body {font-family: Verdana, sans-serif;}
     color: white;
 }
 
+#days li button {
+    background: none;
+    border: none;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+    padding: 6px 10px;
+    border-radius: 50%;
+}
+
 #weekdays, #days {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
@@ -740,4 +750,89 @@ body {font-family: Arial, Helvetica, sans-serif;}
 
 #homeDiv #calendarpagebtn {
     transform: translate(247px, 400px);
+}
+
+#plandayDiv {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    border: 1px solid #FFA500;
+    border-radius: 15px;
+    background-color: #FFA500;
+    box-shadow: 0 4px 10px rgb(0, 0, 0);
+}
+
+#plandayDiv input[type=text],
+#plandayDiv textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    border: none;
+    background-color: white;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: inherit;
+}
+
+#plandayDiv input [type=text]:focus,
+#plandayDiv textarea:focus {
+    background-color: white;
+    outline: none;
+}
+
+#plandayDiv hr {
+    border: 1px solid #FFA500;
+    margin-bottom: 25px;
+}
+
+#plandayDiv button {
+    background-color: white;
+    color: black;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+    border-radius: 12px;
+}
+
+#plandayDiv button:hover {
+    opacity: 1;
+}
+
+#plandayDiv h1 {
+    text-align: center;
+    font-size: 40px;
+}
+
+#plandayDiv #hobbyName {
+    width: 70%;
+    transform: translate(0px, 0px);
+}
+
+#addItemsDiv #timePeriod {
+    width: 35%;
+    transform: translate(0px, 0px);
+}
+
+
+#plandayDiv #savebtn {
+    width: 45%;
+    transform: translate(0px, 0px);
+}
+
+#plandayDiv #daydiscardbtn {
+    width: 45%;
+    transform: translate(60px, 0px);
+}
+
+#plandayDiv #calendarReturnbtn {
+    width: 20%;
+    transform: translate(-22px, -375px);
+    background-color: #FFA500;
+    font-size: 20px;
+    font-weight: bold;
 }
