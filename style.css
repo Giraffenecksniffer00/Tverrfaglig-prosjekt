@@ -23,6 +23,8 @@ body {font-family: Verdana, sans-serif;}
     text-transform: uppercase;
     letter-spacing: 3px;
     text-align: center;
+    cursor: default;
+    user-select: none;
 }
 
 #monthDiv #prev,
@@ -50,12 +52,16 @@ body {font-family: Verdana, sans-serif;}
     color: white;
     text-align: center;
     font-size: 24px;
+    cursor: default;
+    user-select: none;
 }
 
 #days {
     margin: 0;
     padding: 10px 0;
     background-color: #FFA500;
+    cursor:default;
+    user-select: none;
 }
 
 #days li {
@@ -141,6 +147,8 @@ body {font-family: Verdana, sans-serif;}
     padding: 14px 16px;
     text-decoration: none;
     font-size: 17px;
+    cursor: pointer;
+    user-select: none;
 }
 
 .topNav a:hover{
@@ -714,42 +722,6 @@ body {font-family: Arial, Helvetica, sans-serif;}
 #searchDiv label[for="🔍"] {
     display: block;
     margin-left: 80px;
-}
-
-#homeDiv button {
-    background-color: #FFA500;
-    color: white;
-    padding: 14px 20px;
-    margin: 8px 0;
-    border: none;
-    cursor: pointer;
-    opacity: 0.9;
-    border-radius: 12px;
-    font-weight: bold;
-}
-
-#homeDiv #profilepagebtn,
-#homeDiv #markedpagebtn,
-#homeDiv #calendarpagebtn {
-    display: inline-block;
-    width: 12.5%;
-    font-size: 20px;
-    height: 70px;
-    padding: 0;
-    margin: 8px 0;
-    transform: none;
-}
-
-#homeDiv #profilepagebtn {
-    transform: translate(620px, 150px);
-}
-
-#homeDiv #markedpagebtn {
-    transform: translate(434px, 270px);
-}
-
-#homeDiv #calendarpagebtn {
-    transform: translate(247px, 400px);
 }
 
 #plandayDiv {
