@@ -13,6 +13,7 @@ const searchDiv = document.getElementById("searchDiv")
 const addItemsDiv = document.getElementById("addItemsDiv")
 
 const saleReturnbtn = document.getElementById("saleReturnbtn")
+const searchReturnbtn = document.getElementById("searchReturnbtn")
 
 let topNavDivsDict = {}
 
@@ -67,4 +68,10 @@ saleReturnbtn.addEventListener("click", () => {
     searchbtn.style.display = "Block"
     addbtn.style.display = "Block"
     addItemsDiv.style.display = "None"
+})
+
+searchReturnbtn.addEventListener("click", () => {
+    searchbtn.style.display = "Block"
+    addbtn.style.display = "Block"
+    searchDiv.style.display = "None"
 })
