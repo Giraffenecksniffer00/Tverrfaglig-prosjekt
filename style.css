@@ -65,12 +65,12 @@ body {font-family: Verdana, sans-serif;}
     color: white;
     padding: 15px 0;
 }
-/*
+
 #days li #active {
     padding: 5px;
     color: white;
 }
-*/
+
 #weekdays, #days {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
