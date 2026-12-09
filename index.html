@@ -17,7 +17,11 @@
         <a id="calendarTopNav">Kalender</a>
     </div>
 
-    <div id="homeDiv" style="display: none;">HOME</div>
+    <div id="homeDiv" style="display: none;">
+        <button type="button" id="profilepagebtn">Profile</button>
+        <button type="button" id="markedpagebtn">Marked</button>
+        <button type="button" id="calendarpagebtn">Calendar</button>
+    </div>
     <div id="profileDiv" style="display: none;">
             <div id="displayName">
                 <a>Placeholder Display name</a>
@@ -26,6 +30,7 @@
                 <a>@Placeholderusername</a>
             </div>
             <button type="button" id="Edit">☰</button>
+            <button type="button" id="profileReturnbtn">Back</button>
             <div id="inholdBoks"></div>
     </div>
     <div id="markedDiv" style="display: none;">
@@ -71,8 +76,8 @@
         <div id="monthDiv">
             <ul>
                 <li id="prev">←</li>
-                <li id="next">→</li>
                 <li>November<br><span style="font-size:18px">2026</span></li>
+                <li id="next">→</li>
             </ul>
         </div>        
         <ul id="weekdays">
@@ -117,6 +122,7 @@
             <li>29</li>
             <li>30</li>
         </ul>
+        <button type="button" id="calendarReturnbtn">Back</button>
     </div>
 
     <div id="signUpLoginDiv">
